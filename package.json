@@ -1,0 +1,14 @@
+{
+  "name": "roblox-thumbnail-viewer",
+  "version": "1.0.0",
+  "description": "Roblox thumbnail viewer CLI, pixel analyzer, and 553-game Explore chart benchmark dataset.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "inspect": "node scripts/inspect-game.mjs",
+    "benchmark": "node scripts/analyze-explore-charts.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.34.0"
+  }
+}

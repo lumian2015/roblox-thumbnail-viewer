@@ -1,0 +1,1321 @@
+{
+  "generatedAt": "2026-12-02T12:51:13.723Z",
+  "sampleSize": 553,
+  "failedDownloads": 0,
+  "sortCounts": {
+    "top-trending": 94,
+    "up-and-coming": 97,
+    "top-playing-now": 100,
+    "fun-with-friends": 88,
+    "top-revisited": 90,
+    "top-earning": 95,
+    "top-paid-access": 78,
+    "top-rated": 98,
+    "most-popular": 96,
+    "trending-music-experiences": 19
+  },
+  "overall": {
+    "count": 553,
+    "medianCcu": 2020,
+    "warmShare": 47.4,
+    "coolShare": 38,
+    "balancedShare": 14.6,
+    "multiThumbShare": 90.8,
+    "avgThumbs": 3.93,
+    "metrics": {
+      "brightness": {
+        "p25": 30.8,
+        "median": 45.6,
+        "p75": 56.1,
+        "mean": 43.5
+      },
+      "contrast": {
+        "p25": 18.7,
+        "median": 22,
+        "p75": 25.8,
+        "mean": 22.2
+      },
+      "saturation": {
+        "p25": 34.4,
+        "median": 47.2,
+        "p75": 58.9,
+        "mean": 46.8
+      },
+      "warmPct": {
+        "p25": 21,
+        "median": 42.1,
+        "p75": 76.9,
+        "mean": 48
+      },
+      "coolPct": {
+        "p25": 8.1,
+        "median": 34.3,
+        "p75": 59.6,
+        "mean": 37.3
+      },
+      "edgeClarity": {
+        "p25": 9.5,
+        "median": 12.5,
+        "p75": 15.4,
+        "mean": 12.7
+      },
+      "centerFocus": {
+        "p25": 1.1,
+        "median": 1.3,
+        "p75": 1.6,
+        "mean": 1.5
+      },
+      "bottomBusyRatio": {
+        "p25": 0.7,
+        "median": 0.9,
+        "p75": 1.1,
+        "mean": 0.9
+      },
+      "borderBrightness": {
+        "p25": 25,
+        "median": 44.1,
+        "p75": 58.4,
+        "mean": 42.2
+      }
+    }
+  },
+  "top100Ccu": {
+    "count": 100,
+    "medianCcu": 22411,
+    "warmShare": 45,
+    "coolShare": 39,
+    "balancedShare": 16,
+    "multiThumbShare": 94,
+    "avgThumbs": 4.14,
+    "metrics": {
+      "brightness": {
+        "p25": 31.7,
+        "median": 48.8,
+        "p75": 56.1,
+        "mean": 44.5
+      },
+      "contrast": {
+        "p25": 18.8,
+        "median": 22.3,
+        "p75": 25.7,
+        "mean": 22.3
+      },
+      "saturation": {
+        "p25": 38.2,
+        "median": 51.1,
+        "p75": 64.3,
+        "mean": 51.2
+      },
+      "warmPct": {
+        "p25": 23.8,
+        "median": 42.9,
+        "p75": 74.5,
+        "mean": 47.7
+      },
+      "coolPct": {
+        "p25": 11.7,
+        "median": 40.8,
+        "p75": 60.9,
+        "mean": 39.6
+      },
+      "edgeClarity": {
+        "p25": 9.8,
+        "median": 12.3,
+        "p75": 14.8,
+        "mean": 12.6
+      },
+      "centerFocus": {
+        "p25": 1.1,
+        "median": 1.3,
+        "p75": 1.6,
+        "mean": 1.4
+      },
+      "bottomBusyRatio": {
+        "p25": 0.7,
+        "median": 0.9,
+        "p75": 1.1,
+        "mean": 0.9
+      },
+      "borderBrightness": {
+        "p25": 26.9,
+        "median": 48.7,
+        "p75": 61,
+        "mean": 44.1
+      }
+    }
+  },
+  "midTier": {
+    "count": 453,
+    "medianCcu": 1172,
+    "warmShare": 47.9,
+    "coolShare": 37.7,
+    "balancedShare": 14.3,
+    "multiThumbShare": 90.1,
+    "avgThumbs": 3.88,
+    "metrics": {
+      "brightness": {
+        "p25": 30.1,
+        "median": 44.9,
+        "p75": 55.9,
+        "mean": 43.2
+      },
+      "contrast": {
+        "p25": 18.7,
+        "median": 21.9,
+        "p75": 25.8,
+        "mean": 22.1
+      },
+      "saturation": {
+        "p25": 32.9,
+        "median": 46.6,
+        "p75": 57.9,
+        "mean": 45.8
+      },
+      "warmPct": {
+        "p25": 20.9,
+        "median": 41.6,
+        "p75": 77.3,
+        "mean": 48
+      },
+      "coolPct": {
+        "p25": 7.7,
+        "median": 31.5,
+        "p75": 59.2,
+        "mean": 36.8
+      },
+      "edgeClarity": {
+        "p25": 9.4,
+        "median": 12.5,
+        "p75": 15.6,
+        "mean": 12.7
+      },
+      "centerFocus": {
+        "p25": 1.1,
+        "median": 1.3,
+        "p75": 1.6,
+        "mean": 1.5
+      },
+      "bottomBusyRatio": {
+        "p25": 0.7,
+        "median": 0.9,
+        "p75": 1.1,
+        "mean": 0.9
+      },
+      "borderBrightness": {
+        "p25": 24.9,
+        "median": 43.9,
+        "p75": 58.2,
+        "mean": 41.8
+      }
+    }
+  },
+  "bySort": {
+    "top-trending": {
+      "count": 94,
+      "medianCcu": 4064,
+      "warmShare": 41.5,
+      "coolShare": 42.6,
+      "balancedShare": 16,
+      "multiThumbShare": 91.5,
+      "avgThumbs": 3.76,
+      "metrics": {
+        "brightness": {
+          "p25": 31.8,
+          "median": 44.9,
+          "p75": 56,
+          "mean": 42.6
+        },
+        "contrast": {
+          "p25": 18.3,
+          "median": 21.3,
+          "p75": 25.4,
+          "mean": 21.5
+        },
+        "saturation": {
+          "p25": 37.3,
+          "median": 47.1,
+          "p75": 56.2,
+          "mean": 47.2
+        },
+        "warmPct": {
+          "p25": 18.5,
+          "median": 41,
+          "p75": 76.9,
+          "mean": 46.2
+        },
+        "coolPct": {
+          "p25": 7.5,
+          "median": 40.1,
+          "p75": 59.2,
+          "mean": 40.2
+        },
+        "edgeClarity": {
+          "p25": 9.5,
+          "median": 12.5,
+          "p75": 15.5,
+          "mean": 12.7
+        },
+        "centerFocus": {
+          "p25": 1.1,
+          "median": 1.3,
+          "p75": 1.6,
+          "mean": 1.9
+        },
+        "bottomBusyRatio": {
+          "p25": 0.6,
+          "median": 0.9,
+          "p75": 1.1,
+          "mean": 0.9
+        },
+        "borderBrightness": {
+          "p25": 26.6,
+          "median": 44.1,
+          "p75": 56.9,
+          "mean": 41
+        }
+      }
+    },
+    "up-and-coming": {
+      "count": 97,
+      "medianCcu": 3420,
+      "warmShare": 45.4,
+      "coolShare": 40.2,
+      "balancedShare": 14.4,
+      "multiThumbShare": 86.6,
+      "avgThumbs": 3.48,
+      "metrics": {
+        "brightness": {
+          "p25": 31,
+          "median": 47.5,
+          "p75": 57,
+          "mean": 43.9
+        },
+        "contrast": {
+          "p25": 17.9,
+          "median": 20.6,
+          "p75": 24.6,
+          "mean": 21.1
+        },
+        "saturation": {
+          "p25": 37.2,
+          "median": 49.2,
+          "p75": 56.9,
+          "mean": 48
+        },
+        "warmPct": {
+          "p25": 20,
+          "median": 40.3,
+          "p75": 75.5,
+          "mean": 46.6
+        },
+        "coolPct": {
+          "p25": 11.2,
+          "median": 35,
+          "p75": 59.2,
+          "mean": 38.1
+        },
+        "edgeClarity": {
+          "p25": 9.4,
+          "median": 12.8,
+          "p75": 15.3,
+          "mean": 12.6
+        },
+        "centerFocus": {
+          "p25": 1.1,
+          "median": 1.3,
+          "p75": 1.6,
+          "mean": 1.4
+        },
+        "bottomBusyRatio": {
+          "p25": 0.7,
+          "median": 0.9,
+          "p75": 1,
+          "mean": 0.8
+        },
+        "borderBrightness": {
+          "p25": 24.1,
+          "median": 47.3,
+          "p75": 59.2,
+          "mean": 41.9
+        }
+      }
+    },
+    "top-playing-now": {
+      "count": 100,
+      "medianCcu": 22411,
+      "warmShare": 45,
+      "coolShare": 40,
+      "balancedShare": 15,
+      "multiThumbShare": 94,
+      "avgThumbs": 4.14,
+      "metrics": {
+        "brightness": {
+          "p25": 31.7,
+          "median": 48.5,
+          "p75": 56.1,
+          "mean": 44.6
+        },
+        "contrast": {
+          "p25": 19.3,
+          "median": 22.4,
+          "p75": 25.9,
+          "mean": 22.4
+        },
+        "saturation": {
+          "p25": 38.4,
+          "median": 51.4,
+          "p75": 64.3,
+          "mean": 51.6
+        },
+        "warmPct": {
+          "p25": 23.8,
+          "median": 41.8,
+          "p75": 74.5,
+          "mean": 47.9
+        },
+        "coolPct": {
+          "p25": 11.2,
+          "median": 40.8,
+          "p75": 60.9,
+          "mean": 39.1
+        },
+        "edgeClarity": {
+          "p25": 10,
+          "median": 12.6,
+          "p75": 14.9,
+          "mean": 12.6
+        },
+        "centerFocus": {
+          "p25": 1.1,
+          "median": 1.3,
+          "p75": 1.6,
+          "mean": 1.4
+        },
+        "bottomBusyRatio": {
+          "p25": 0.7,
+          "median": 0.9,
+          "p75": 1.1,
+          "mean": 0.9
+        },
+        "borderBrightness": {
+          "p25": 26.6,
+          "median": 48.7,
+          "p75": 61.6,
+          "mean": 44
+        }
+      }
+    },
+    "fun-with-friends": {
+      "count": 88,
+      "medianCcu": 3399,
+      "warmShare": 52.3,
+      "coolShare": 30.7,
+      "balancedShare": 17,
+      "multiThumbShare": 93.2,
+      "avgThumbs": 4.11,
+      "metrics": {
+        "brightness": {
+          "p25": 30.1,
+          "median": 46,
+          "p75": 55.5,
+          "mean": 43.5
+        },
+        "contrast": {
+          "p25": 19.4,
+          "median": 22.4,
+          "p75": 26.2,
+          "mean": 22.5
+        },
+        "saturation": {
+          "p25": 33.8,
+          "median": 46,
+          "p75": 59.7,
+          "mean": 46.5
+        },
+        "warmPct": {
+          "p25": 26.2,
+          "median": 45.6,
+          "p75": 87.9,
+          "mean": 52.4
+        },
+        "coolPct": {
+          "p25": 5.1,
+          "median": 30.6,
+          "p75": 56,
+          "mean": 33.5
+        },
+        "edgeClarity": {
+          "p25": 9.2,
+          "median": 12,
+          "p75": 15,
+          "mean": 12.7
+        },
+        "centerFocus": {
+          "p25": 1,
+          "median": 1.2,
+          "p75": 1.5,
+          "mean": 1.9
+        },
+        "bottomBusyRatio": {
+          "p25": 0.8,
+          "median": 1,
+          "p75": 1.1,
+          "mean": 1
+        },
+        "borderBrightness": {
+          "p25": 24.7,
+          "median": 44.3,
+          "p75": 56,
+          "mean": 41.9
+        }
+      }
+    },
+    "top-revisited": {
+      "count": 90,
+      "medianCcu": 2743,
+      "warmShare": 55.6,
+      "coolShare": 31.1,
+      "balancedShare": 13.3,
+      "multiThumbShare": 94.4,
+      "avgThumbs": 4.16,
+      "metrics": {
+        "brightness": {
+          "p25": 27.5,
+          "median": 38,
+          "p75": 51,
+          "mean": 39.8
+        },
+        "contrast": {
+          "p25": 18.2,
+          "median": 22.5,
+          "p75": 26.6,
+          "mean": 22.5
+        },
+        "saturation": {
+          "p25": 35.4,
+          "median": 46.5,
+          "p75": 56.7,
+          "mean": 46
+        },
+        "warmPct": {
+          "p25": 25.2,
+          "median": 56.2,
+          "p75": 87.2,
+          "mean": 55
+        },
+        "coolPct": {
+          "p25": 6.7,
+          "median": 23.3,
+          "p75": 52.4,
+          "mean": 32
+        },
+        "edgeClarity": {
+          "p25": 9.7,
+          "median": 12,
+          "p75": 15.6,
+          "mean": 12.6
+        },
+        "centerFocus": {
+          "p25": 1,
+          "median": 1.3,
+          "p75": 1.7,
+          "mean": 1.5
+        },
+        "bottomBusyRatio": {
+          "p25": 0.7,
+          "median": 0.9,
+          "p75": 1.2,
+          "mean": 0.9
+        },
+        "borderBrightness": {
+          "p25": 23.4,
+          "median": 37.7,
+          "p75": 51.4,
+          "mean": 37.7
+        }
+      }
+    },
+    "top-earning": {
+      "count": 95,
+      "medianCcu": 8508,
+      "warmShare": 51.6,
+      "coolShare": 40,
+      "balancedShare": 8.4,
+      "multiThumbShare": 96.8,
+      "avgThumbs": 4.29,
+      "metrics": {
+        "brightness": {
+          "p25": 29.4,
+          "median": 47.1,
+          "p75": 54.7,
+          "mean": 42.9
+        },
+        "contrast": {
+          "p25": 19.9,
+          "median": 22.7,
+          "p75": 25.9,
+          "mean": 23.1
+        },
+        "saturation": {
+          "p25": 33.1,
+          "median": 42.3,
+          "p75": 59.2,
+          "mean": 45.2
+        },
+        "warmPct": {
+          "p25": 27.4,
+          "median": 47.5,
+          "p75": 82.1,
+          "mean": 52
+        },
+        "coolPct": {
+          "p25": 7,
+          "median": 33.4,
+          "p75": 62.5,
+          "mean": 37.2
+        },
+        "edgeClarity": {
+          "p25": 10.4,
+          "median": 12.6,
+          "p75": 15.1,
+          "mean": 13
+        },
+        "centerFocus": {
+          "p25": 1.1,
+          "median": 1.3,
+          "p75": 1.5,
+          "mean": 1.4
+        },
+        "bottomBusyRatio": {
+          "p25": 0.7,
+          "median": 0.9,
+          "p75": 1.2,
+          "mean": 1
+        },
+        "borderBrightness": {
+          "p25": 25.1,
+          "median": 42.9,
+          "p75": 56.5,
+          "mean": 41.2
+        }
+      }
+    },
+    "top-paid-access": {
+      "count": 78,
+      "medianCcu": 2,
+      "warmShare": 50,
+      "coolShare": 39.7,
+      "balancedShare": 10.3,
+      "multiThumbShare": 85.9,
+      "avgThumbs": 3.74,
+      "metrics": {
+        "brightness": {
+          "p25": 24.6,
+          "median": 35.5,
+          "p75": 47.8,
+          "mean": 36.6
+        },
+        "contrast": {
+          "p25": 17.5,
+          "median": 20.1,
+          "p75": 23.7,
+          "mean": 20.6
+        },
+        "saturation": {
+          "p25": 25.5,
+          "median": 37.6,
+          "p75": 49.5,
+          "mean": 39.5
+        },
+        "warmPct": {
+          "p25": 16.7,
+          "median": 49.9,
+          "p75": 80.9,
+          "mean": 49.4
+        },
+        "coolPct": {
+          "p25": 8.1,
+          "median": 29.9,
+          "p75": 62.4,
+          "mean": 38.3
+        },
+        "edgeClarity": {
+          "p25": 8.4,
+          "median": 10.1,
+          "p75": 13.2,
+          "mean": 10.8
+        },
+        "centerFocus": {
+          "p25": 1.1,
+          "median": 1.3,
+          "p75": 1.5,
+          "mean": 1.4
+        },
+        "bottomBusyRatio": {
+          "p25": 0.7,
+          "median": 0.9,
+          "p75": 1.1,
+          "mean": 0.9
+        },
+        "borderBrightness": {
+          "p25": 19.5,
+          "median": 34,
+          "p75": 48,
+          "mean": 34.7
+        }
+      }
+    },
+    "top-rated": {
+      "count": 98,
+      "medianCcu": 785,
+      "warmShare": 40.8,
+      "coolShare": 39.8,
+      "balancedShare": 19.4,
+      "multiThumbShare": 93.9,
+      "avgThumbs": 4.11,
+      "metrics": {
+        "brightness": {
+          "p25": 43.8,
+          "median": 52.8,
+          "p75": 62.5,
+          "mean": 52
+        },
+        "contrast": {
+          "p25": 20.8,
+          "median": 23.4,
+          "p75": 26.2,
+          "mean": 23.4
+        },
+        "saturation": {
+          "p25": 44,
+          "median": 52.6,
+          "p75": 63.7,
+          "mean": 52.9
+        },
+        "warmPct": {
+          "p25": 18.7,
+          "median": 37.5,
+          "p75": 65.9,
+          "mean": 43.6
+        },
+        "coolPct": {
+          "p25": 10.1,
+          "median": 33,
+          "p75": 57.6,
+          "mean": 36.7
+        },
+        "edgeClarity": {
+          "p25": 11,
+          "median": 14.3,
+          "p75": 18,
+          "mean": 14.3
+        },
+        "centerFocus": {
+          "p25": 1.1,
+          "median": 1.2,
+          "p75": 1.5,
+          "mean": 1.3
+        },
+        "bottomBusyRatio": {
+          "p25": 0.7,
+          "median": 0.9,
+          "p75": 1.1,
+          "mean": 0.9
+        },
+        "borderBrightness": {
+          "p25": 43.8,
+          "median": 56.1,
+          "p75": 68.7,
+          "mean": 53.8
+        }
+      }
+    },
+    "most-popular": {
+      "count": 96,
+      "medianCcu": 15331,
+      "warmShare": 55.2,
+      "coolShare": 35.4,
+      "balancedShare": 9.4,
+      "multiThumbShare": 93.8,
+      "avgThumbs": 4.06,
+      "metrics": {
+        "brightness": {
+          "p25": 28.5,
+          "median": 40.6,
+          "p75": 54.3,
+          "mean": 41.3
+        },
+        "contrast": {
+          "p25": 19.1,
+          "median": 21.9,
+          "p75": 25.3,
+          "mean": 21.9
+        },
+        "saturation": {
+          "p25": 33.5,
+          "median": 44.2,
+          "p75": 57.6,
+          "mean": 45.4
+        },
+        "warmPct": {
+          "p25": 25.8,
+          "median": 55,
+          "p75": 83.2,
+          "mean": 53.8
+        },
+        "coolPct": {
+          "p25": 7.4,
+          "median": 32.9,
+          "p75": 61,
+          "mean": 36.2
+        },
+        "edgeClarity": {
+          "p25": 9.9,
+          "median": 11.4,
+          "p75": 14.5,
+          "mean": 12.1
+        },
+        "centerFocus": {
+          "p25": 1.1,
+          "median": 1.3,
+          "p75": 1.6,
+          "mean": 1.4
+        },
+        "bottomBusyRatio": {
+          "p25": 0.7,
+          "median": 0.9,
+          "p75": 1.1,
+          "mean": 0.9
+        },
+        "borderBrightness": {
+          "p25": 21.4,
+          "median": 38.4,
+          "p75": 53.5,
+          "mean": 38.5
+        }
+      }
+    },
+    "trending-music-experiences": {
+      "count": 19,
+      "medianCcu": 106,
+      "warmShare": 31.6,
+      "coolShare": 52.6,
+      "balancedShare": 15.8,
+      "multiThumbShare": 84.2,
+      "avgThumbs": 3.84,
+      "metrics": {
+        "brightness": {
+          "p25": 35.9,
+          "median": 51.5,
+          "p75": 59.3,
+          "mean": 47.3
+        },
+        "contrast": {
+          "p25": 23.1,
+          "median": 24.1,
+          "p75": 27.3,
+          "mean": 24.6
+        },
+        "saturation": {
+          "p25": 33.5,
+          "median": 45.6,
+          "p75": 58.9,
+          "mean": 47
+        },
+        "warmPct": {
+          "p25": 15.5,
+          "median": 29.7,
+          "p75": 47.2,
+          "mean": 34.7
+        },
+        "coolPct": {
+          "p25": 24.8,
+          "median": 47.4,
+          "p75": 71.8,
+          "mean": 48.2
+        },
+        "edgeClarity": {
+          "p25": 10.5,
+          "median": 13.2,
+          "p75": 17.1,
+          "mean": 13.7
+        },
+        "centerFocus": {
+          "p25": 1.1,
+          "median": 1.3,
+          "p75": 1.7,
+          "mean": 1.4
+        },
+        "bottomBusyRatio": {
+          "p25": 0.6,
+          "median": 0.7,
+          "p75": 0.9,
+          "mean": 0.8
+        },
+        "borderBrightness": {
+          "p25": 27.8,
+          "median": 52.5,
+          "p75": 59.4,
+          "mean": 46.2
+        }
+      }
+    }
+  },
+  "byBucket": {
+    "Action & Battlegrounds": {
+      "count": 96,
+      "medianCcu": 2327,
+      "warmShare": 60.4,
+      "coolShare": 25,
+      "balancedShare": 14.6,
+      "multiThumbShare": 85.4,
+      "avgThumbs": 3.69,
+      "metrics": {
+        "brightness": {
+          "p25": 28.3,
+          "median": 37,
+          "p75": 49.3,
+          "mean": 38.4
+        },
+        "contrast": {
+          "p25": 18.9,
+          "median": 22.4,
+          "p75": 25.5,
+          "mean": 22.3
+        },
+        "saturation": {
+          "p25": 28.2,
+          "median": 40.2,
+          "p75": 52.5,
+          "mean": 42
+        },
+        "warmPct": {
+          "p25": 27,
+          "median": 64.6,
+          "p75": 91.2,
+          "mean": 57.2
+        },
+        "coolPct": {
+          "p25": 2.1,
+          "median": 16.4,
+          "p75": 49.9,
+          "mean": 29
+        },
+        "edgeClarity": {
+          "p25": 9.6,
+          "median": 11.7,
+          "p75": 14.5,
+          "mean": 12.1
+        },
+        "centerFocus": {
+          "p25": 1.1,
+          "median": 1.3,
+          "p75": 1.6,
+          "mean": 1.4
+        },
+        "bottomBusyRatio": {
+          "p25": 0.7,
+          "median": 0.9,
+          "p75": 1.1,
+          "mean": 0.9
+        },
+        "borderBrightness": {
+          "p25": 21.1,
+          "median": 35,
+          "p75": 50.2,
+          "mean": 35.7
+        }
+      }
+    },
+    "Horror & Survival": {
+      "count": 57,
+      "medianCcu": 3472,
+      "warmShare": 63.2,
+      "coolShare": 21.1,
+      "balancedShare": 15.8,
+      "multiThumbShare": 89.5,
+      "avgThumbs": 3.74,
+      "metrics": {
+        "brightness": {
+          "p25": 17.9,
+          "median": 28.4,
+          "p75": 43.1,
+          "mean": 30.9
+        },
+        "contrast": {
+          "p25": 16.8,
+          "median": 19.7,
+          "p75": 22.1,
+          "mean": 20.4
+        },
+        "saturation": {
+          "p25": 31.6,
+          "median": 47.1,
+          "p75": 60,
+          "mean": 46.3
+        },
+        "warmPct": {
+          "p25": 36.3,
+          "median": 63.9,
+          "p75": 89.4,
+          "mean": 59.2
+        },
+        "coolPct": {
+          "p25": 2.6,
+          "median": 21.7,
+          "p75": 39.4,
+          "mean": 26.5
+        },
+        "edgeClarity": {
+          "p25": 7.2,
+          "median": 9.3,
+          "p75": 12.7,
+          "mean": 10
+        },
+        "centerFocus": {
+          "p25": 1.2,
+          "median": 1.5,
+          "p75": 1.8,
+          "mean": 1.7
+        },
+        "bottomBusyRatio": {
+          "p25": 0.6,
+          "median": 0.9,
+          "p75": 1.1,
+          "mean": 0.9
+        },
+        "borderBrightness": {
+          "p25": 9.7,
+          "median": 22.6,
+          "p75": 44.9,
+          "mean": 27.4
+        }
+      }
+    },
+    "Obby & Platformer": {
+      "count": 25,
+      "medianCcu": 3030,
+      "warmShare": 48,
+      "coolShare": 40,
+      "balancedShare": 12,
+      "multiThumbShare": 96,
+      "avgThumbs": 4.28,
+      "metrics": {
+        "brightness": {
+          "p25": 40.3,
+          "median": 48.2,
+          "p75": 50.1,
+          "mean": 46.9
+        },
+        "contrast": {
+          "p25": 16.7,
+          "median": 20.7,
+          "p75": 23.8,
+          "mean": 20.3
+        },
+        "saturation": {
+          "p25": 37.3,
+          "median": 51.8,
+          "p75": 60.6,
+          "mean": 47.7
+        },
+        "warmPct": {
+          "p25": 32.5,
+          "median": 44.5,
+          "p75": 62.1,
+          "mean": 51.8
+        },
+        "coolPct": {
+          "p25": 26.5,
+          "median": 40.7,
+          "p75": 56,
+          "mean": 41
+        },
+        "edgeClarity": {
+          "p25": 9,
+          "median": 10.1,
+          "p75": 14.6,
+          "mean": 11.4
+        },
+        "centerFocus": {
+          "p25": 1.1,
+          "median": 1.2,
+          "p75": 1.4,
+          "mean": 1.3
+        },
+        "bottomBusyRatio": {
+          "p25": 0.8,
+          "median": 0.9,
+          "p75": 1.1,
+          "mean": 0.9
+        },
+        "borderBrightness": {
+          "p25": 36.4,
+          "median": 47.8,
+          "p75": 56.6,
+          "mean": 45.7
+        }
+      }
+    },
+    "Other": {
+      "count": 63,
+      "medianCcu": 1359,
+      "warmShare": 46,
+      "coolShare": 39.7,
+      "balancedShare": 14.3,
+      "multiThumbShare": 85.7,
+      "avgThumbs": 3.65,
+      "metrics": {
+        "brightness": {
+          "p25": 31.1,
+          "median": 46.6,
+          "p75": 58.4,
+          "mean": 46
+        },
+        "contrast": {
+          "p25": 21.1,
+          "median": 23.5,
+          "p75": 26.4,
+          "mean": 23.5
+        },
+        "saturation": {
+          "p25": 34.5,
+          "median": 49.6,
+          "p75": 55.7,
+          "mean": 46.7
+        },
+        "warmPct": {
+          "p25": 16.1,
+          "median": 40.9,
+          "p75": 65.2,
+          "mean": 43.8
+        },
+        "coolPct": {
+          "p25": 12.1,
+          "median": 38.3,
+          "p75": 65.3,
+          "mean": 42.2
+        },
+        "edgeClarity": {
+          "p25": 10.2,
+          "median": 13.4,
+          "p75": 16.4,
+          "mean": 13.7
+        },
+        "centerFocus": {
+          "p25": 1,
+          "median": 1.3,
+          "p75": 1.8,
+          "mean": 1.4
+        },
+        "bottomBusyRatio": {
+          "p25": 0.6,
+          "median": 0.8,
+          "p75": 1.1,
+          "mean": 0.8
+        },
+        "borderBrightness": {
+          "p25": 29,
+          "median": 49.6,
+          "p75": 61.3,
+          "mean": 45.5
+        }
+      }
+    },
+    "RPG & Adventure": {
+      "count": 55,
+      "medianCcu": 1329,
+      "warmShare": 41.8,
+      "coolShare": 43.6,
+      "balancedShare": 14.5,
+      "multiThumbShare": 90.9,
+      "avgThumbs": 3.84,
+      "metrics": {
+        "brightness": {
+          "p25": 28.8,
+          "median": 36.8,
+          "p75": 49.4,
+          "mean": 38.9
+        },
+        "contrast": {
+          "p25": 20.6,
+          "median": 24.9,
+          "p75": 26.8,
+          "mean": 23.9
+        },
+        "saturation": {
+          "p25": 41.2,
+          "median": 46.5,
+          "p75": 57.2,
+          "mean": 46.4
+        },
+        "warmPct": {
+          "p25": 23,
+          "median": 33.6,
+          "p75": 81.1,
+          "mean": 46.9
+        },
+        "coolPct": {
+          "p25": 9.6,
+          "median": 32.3,
+          "p75": 62.5,
+          "mean": 38.1
+        },
+        "edgeClarity": {
+          "p25": 10.5,
+          "median": 14.3,
+          "p75": 17.9,
+          "mean": 14.3
+        },
+        "centerFocus": {
+          "p25": 1,
+          "median": 1.1,
+          "p75": 1.4,
+          "mean": 2.2
+        },
+        "bottomBusyRatio": {
+          "p25": 0.9,
+          "median": 1,
+          "p75": 1.2,
+          "mean": 1
+        },
+        "borderBrightness": {
+          "p25": 21.5,
+          "median": 33,
+          "p75": 47.3,
+          "mean": 35
+        }
+      }
+    },
+    "Roleplay & Social": {
+      "count": 45,
+      "medianCcu": 371,
+      "warmShare": 53.3,
+      "coolShare": 28.9,
+      "balancedShare": 17.8,
+      "multiThumbShare": 88.9,
+      "avgThumbs": 4.24,
+      "metrics": {
+        "brightness": {
+          "p25": 28.8,
+          "median": 45.5,
+          "p75": 54.6,
+          "mean": 43.2
+        },
+        "contrast": {
+          "p25": 17.1,
+          "median": 22.2,
+          "p75": 24.1,
+          "mean": 21.4
+        },
+        "saturation": {
+          "p25": 33.6,
+          "median": 44.2,
+          "p75": 53.7,
+          "mean": 44.6
+        },
+        "warmPct": {
+          "p25": 31.1,
+          "median": 50.7,
+          "p75": 87.3,
+          "mean": 55.5
+        },
+        "coolPct": {
+          "p25": 4.2,
+          "median": 20.2,
+          "p75": 54.3,
+          "mean": 32.2
+        },
+        "edgeClarity": {
+          "p25": 8.8,
+          "median": 11.3,
+          "p75": 15.2,
+          "mean": 12
+        },
+        "centerFocus": {
+          "p25": 1,
+          "median": 1.2,
+          "p75": 1.4,
+          "mean": 1.3
+        },
+        "bottomBusyRatio": {
+          "p25": 0.8,
+          "median": 0.9,
+          "p75": 1.3,
+          "mean": 1
+        },
+        "borderBrightness": {
+          "p25": 25.1,
+          "median": 41.7,
+          "p75": 53.4,
+          "mean": 42
+        }
+      }
+    },
+    "Tycoon & Simulation": {
+      "count": 212,
+      "medianCcu": 1974,
+      "warmShare": 37.7,
+      "coolShare": 48.1,
+      "balancedShare": 14.2,
+      "multiThumbShare": 94.8,
+      "avgThumbs": 4.08,
+      "metrics": {
+        "brightness": {
+          "p25": 39.9,
+          "median": 52,
+          "p75": 60.6,
+          "mean": 49.2
+        },
+        "contrast": {
+          "p25": 19.1,
+          "median": 21.7,
+          "p75": 25.3,
+          "mean": 22.1
+        },
+        "saturation": {
+          "p25": 36.9,
+          "median": 50.5,
+          "p75": 60.8,
+          "mean": 49.5
+        },
+        "warmPct": {
+          "p25": 15.8,
+          "median": 34.3,
+          "p75": 59.4,
+          "mean": 40.3
+        },
+        "coolPct": {
+          "p25": 17.6,
+          "median": 44.3,
+          "p75": 66.3,
+          "mean": 43
+        },
+        "edgeClarity": {
+          "p25": 10,
+          "median": 12.8,
+          "p75": 15.8,
+          "mean": 13.2
+        },
+        "centerFocus": {
+          "p25": 1.1,
+          "median": 1.3,
+          "p75": 1.5,
+          "mean": 1.4
+        },
+        "bottomBusyRatio": {
+          "p25": 0.7,
+          "median": 0.8,
+          "p75": 1,
+          "mean": 0.9
+        },
+        "borderBrightness": {
+          "p25": 38,
+          "median": 52.5,
+          "p75": 64.5,
+          "mean": 49.6
+        }
+      }
+    }
+  }
+}
