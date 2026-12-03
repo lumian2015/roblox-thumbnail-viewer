@@ -1,10 +1,11 @@
+#!/usr/bin/env node
 /**
  * CLI Roblox Thumbnail Viewer & Benchmark Inspector
- * Usage: node scripts/inspect-game.mjs <roblox-game-url-or-place-id>
- * Example: node scripts/inspect-game.mjs https://www.roblox.com/games/920587237/Adopt-Me
+ * Usage: npx roblox-thumbnail-viewer <roblox-game-url-or-place-id> [--json]
+ * Example: npx roblox-thumbnail-viewer https://www.roblox.com/games/920587237/Adopt-Me
  */
 import fs from 'node:fs/promises';
-import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
 function parsePlaceId(input) {
@@ -129,11 +130,15 @@ async function getJson(url) {
 }
 
 async function main() {
-  const arg = process.argv[2];
-  const placeId = parsePlaceId(arg);
-  if (!placeId) {
-    console.error('Usage: node scripts/inspect-game.mjs <roblox-game-url-or-place-id>');
-    process.exit(1);
+  const args = process.argv.slice(2);
+  const asJson = args.includes('--json');
+  const help = args.includes('--help') || args.includes('-h');
+  const target = args.find((a) => !a.startsWith('-'));
+  const placeId = parsePlaceId(target);
+  if (help || !placeId) {
+    console.error('Usage: roblox-thumbnail-viewer <roblox-game-url-or-place-id> [--json]');
+    console.error('Example: roblox-thumbnail-viewer https://www.roblox.com/games/920587237/Adopt-Me');
+    process.exit(help ? 0 : 1);
   }
 
   const uni = await getJson(`https://apis.roblox.com/universes/v1/places/${placeId}/universe`);
@@ -150,20 +155,41 @@ async function main() {
   const thumbs = (thumbData.data?.[0]?.thumbnails || []).filter((t) => t.state === 'Completed' && t.imageUrl);
   const iconUrl = iconData.data?.[0]?.imageUrl || null;
 
-  const summary = JSON.parse(await fs.readFile(path.resolve('data/summary-2026-12-02.json'), 'utf8'));
+  const summaryPath = fileURLToPath(new URL('../data/summary-2026-12-02.json', import.meta.url));
+  const summary = JSON.parse(await fs.readFile(summaryPath, 'utf8'));
   const overall = summary.overall.metrics;
+
+  const results = [];
+  for (let i = 0; i < thumbs.length; i++) {
+    const res = await fetch(thumbs[i].imageUrl, { signal: AbortSignal.timeout(12000) });
+    const buf = Buffer.from(await res.arrayBuffer());
+    const { data, info } = await sharp(buf).resize(160, 90, { fit: 'cover' }).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+    const m = analyzeRgb(data, info.width, info.height);
+    results.push({ index: i + 1, imageUrl: thumbs[i].imageUrl, metrics: m });
+  }
+
+  if (asJson) {
+    console.log(JSON.stringify({
+      name: g?.name ?? null,
+      placeId,
+      universeId: uId,
+      genre: [g?.genre_l1, g?.genre_l2].filter(Boolean).join(' / ') || null,
+      playing: g?.playing ?? 0,
+      activeThumbnails: thumbs.length,
+      iconUrl,
+      thumbnails: results,
+    }, null, 2));
+    return;
+  }
 
   console.log(`\nGame: ${g?.name} (placeId=${placeId}, universeId=${uId})`);
   console.log(`Genre: ${g?.genre_l1 || 'N/A'}${g?.genre_l2 ? ' / ' + g.genre_l2 : ''} | Playing: ${g?.playing ?? 0}`);
   console.log(`Active thumbnails: ${thumbs.length} (Top 553 avg: ${summary.overall.avgThumbs})`);
   if (iconUrl) console.log(`Icon (512x512): ${iconUrl}`);
 
-  for (let i = 0; i < thumbs.length; i++) {
-    const res = await fetch(thumbs[i].imageUrl, { signal: AbortSignal.timeout(12000) });
-    const buf = Buffer.from(await res.arrayBuffer());
-    const { data, info } = await sharp(buf).resize(160, 90, { fit: 'cover' }).removeAlpha().raw().toBuffer({ resolveWithObject: true });
-    const m = analyzeRgb(data, info.width, info.height);
-    console.log(`\nThumbnail #${i + 1}: ${thumbs[i].imageUrl}`);
+  for (const r of results) {
+    const m = r.metrics;
+    console.log(`\nThumbnail #${r.index}: ${r.imageUrl}`);
     console.log(`  Brightness:    ${m.brightness}%  (Top 553 P25-P75: ${overall.brightness.p25}-${overall.brightness.p75}%)`);
     console.log(`  RMS Contrast:  ${m.contrast}    (Top 553 P25-P75: ${overall.contrast.p25}-${overall.contrast.p75})`);
     console.log(`  Saturation:    ${m.saturation}%  (Top 553 P25-P75: ${overall.saturation.p25}-${overall.saturation.p75}%)`);

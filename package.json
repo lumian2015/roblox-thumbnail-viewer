@@ -1,9 +1,39 @@
 {
   "name": "roblox-thumbnail-viewer",
   "version": "1.0.0",
-  "description": "Roblox thumbnail viewer CLI, pixel analyzer, and 553-game Explore chart benchmark dataset.",
+  "description": "Roblox thumbnail viewer CLI, 160x90 mobile pixel analyzer, and 553-game Explore chart CTR benchmark dataset.",
   "type": "module",
   "license": "MIT",
+  "homepage": "https://rblxthumbs.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lumian2015/roblox-thumbnail-viewer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lumian2015/roblox-thumbnail-viewer/issues"
+  },
+  "keywords": [
+    "roblox",
+    "roblox-thumbnail",
+    "roblox-thumbnail-viewer",
+    "roblox-icon",
+    "roblox-gamedev",
+    "ctr",
+    "benchmark",
+    "cli"
+  ],
+  "bin": {
+    "roblox-thumbnail-viewer": "./scripts/inspect-game.mjs"
+  },
+  "files": [
+    "scripts/",
+    "data/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "inspect": "node scripts/inspect-game.mjs",
     "benchmark": "node scripts/analyze-explore-charts.mjs"

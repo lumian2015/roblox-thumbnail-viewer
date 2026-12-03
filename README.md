@@ -36,6 +36,14 @@ If you want a browser UI instead of running Node locally, the same 160x90 mobile
 Requires Node.js 20+.
 
 ```bash
+npx roblox-thumbnail-viewer https://www.roblox.com/games/920587237/Adopt-Me
+# Or JSON output:
+npx roblox-thumbnail-viewer 920587237 --json
+```
+
+Or run from a local clone:
+
+```bash
 npm install
 node scripts/inspect-game.mjs https://www.roblox.com/games/920587237/Adopt-Me
 ```
